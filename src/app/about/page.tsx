@@ -45,7 +45,7 @@ export default function AboutPage() {
           description="Established with a vision of redefining luxury fashion"
           subdescription="ZARBAFT ROYALE represents three generations of craftsmanship and passion for premium fashion"
           icon={Heart}
-          imageSrc="http://img.b2bpic.net/free-photo/young-handsome-man-choosing-cloth-shop_1303-19847.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/young-handsome-man-choosing-cloth-shop_1303-19847.jpg?_wi=13"
           imageAlt="ZARBAFT ROYALE heritage"
           mediaAnimation="slide-up"
           useInvertedBackground={false}
@@ -65,7 +65,7 @@ export default function AboutPage() {
               description:
                 "We partner with suppliers who share our commitment to ethical practices, ensuring every material is sourced responsibly and sustainably.",
               tags: ["Ethics", "Sustainability", "Transparency"],
-              imageSrc: "http://img.b2bpic.net/free-photo/young-handsome-man-choosing-cloth-shop_1303-19847.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/young-handsome-man-choosing-cloth-shop_1303-19847.jpg?_wi=14",
               imageAlt: "Ethical sourcing practices",
             },
             {
@@ -75,7 +75,7 @@ export default function AboutPage() {
               description:
                 "Our dedicated team continuously innovates to meet and exceed customer expectations, from AI-powered support to personalized styling services.",
               tags: ["Innovation", "Support", "Service"],
-              imageSrc: "http://img.b2bpic.net/free-photo/side-view-gorgeous-girl-lace-dress-bending-backward_7502-9033.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/side-view-gorgeous-girl-lace-dress-bending-backward_7502-9033.jpg?_wi=4",
               imageAlt: "Customer service excellence",
             },
           ]}
