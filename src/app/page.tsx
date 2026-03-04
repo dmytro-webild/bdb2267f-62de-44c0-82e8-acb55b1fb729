@@ -49,31 +49,31 @@ export default function HomePage() {
           background={{ variant: "plain" }}
           mediaItems={[
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/young-handsome-man-choosing-cloth-shop_1303-19847.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/young-handsome-man-choosing-cloth-shop_1303-19847.jpg?_wi=1",
               imageAlt: "Premium luxury product 1",
             },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/young-handsome-man-choosing-cloth-shop_1303-19847.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/young-handsome-man-choosing-cloth-shop_1303-19847.jpg?_wi=2",
               imageAlt: "Premium luxury product 2",
             },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/thimble-silk-high-angle_23-2148897940.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/thimble-silk-high-angle_23-2148897940.jpg?_wi=1",
               imageAlt: "Premium luxury product 3",
             },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/pretty-blonde-woman-with-wavy-hair-dressed-skirt-light-blouse-white-jacket-sits-chair_197531-33594.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/pretty-blonde-woman-with-wavy-hair-dressed-skirt-light-blouse-white-jacket-sits-chair_197531-33594.jpg?_wi=1",
               imageAlt: "Premium luxury product 4",
             },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/young-handsome-man-choosing-cloth-shop_1303-19847.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/young-handsome-man-choosing-cloth-shop_1303-19847.jpg?_wi=3",
               imageAlt: "Premium luxury product 5",
             },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/young-handsome-man-choosing-cloth-shop_1303-19847.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/young-handsome-man-choosing-cloth-shop_1303-19847.jpg?_wi=4",
               imageAlt: "Premium luxury product 6",
             },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/luxurious-dark-blue-silk-fabric-drapes-with-elegant-folds_84443-73639.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/luxurious-dark-blue-silk-fabric-drapes-with-elegant-folds_84443-73639.jpg?_wi=1",
               imageAlt: "Premium luxury product 7",
             },
           ]}
@@ -94,7 +94,7 @@ export default function HomePage() {
           description="Founded with a vision of timeless luxury"
           subdescription="ZARBAFT ROYALE - Where elegance meets excellence"
           icon={Award}
-          imageSrc="http://img.b2bpic.net/free-photo/young-handsome-man-choosing-cloth-shop_1303-19847.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/young-handsome-man-choosing-cloth-shop_1303-19847.jpg?_wi=5"
           imageAlt="ZARBAFT ROYALE luxury collection"
           mediaAnimation="slide-up"
           useInvertedBackground={false}
@@ -114,7 +114,7 @@ export default function HomePage() {
               description:
                 "Each piece is crafted from the finest materials sourced from premium suppliers around the world, ensuring uncompromising quality and durability.",
               tags: ["Quality", "Luxury"],
-              imageSrc: "http://img.b2bpic.net/free-photo/young-handsome-man-choosing-cloth-shop_1303-19847.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/young-handsome-man-choosing-cloth-shop_1303-19847.jpg?_wi=6",
               imageAlt: "Premium material showcase",
             },
             {
@@ -124,7 +124,7 @@ export default function HomePage() {
               description:
                 "Our master craftspeople bring decades of expertise to every stitch, creating garments that transcend trends and endure through time.",
               tags: ["Craftsmanship", "Heritage"],
-              imageSrc: "http://img.b2bpic.net/free-photo/side-view-gorgeous-girl-lace-dress-bending-backward_7502-9033.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/side-view-gorgeous-girl-lace-dress-bending-backward_7502-9033.jpg?_wi=1",
               imageAlt: "Expert craftsmanship detail",
             },
           ]}
@@ -222,7 +222,7 @@ export default function HomePage() {
             rows: 5,
           }}
           useInvertedBackground={false}
-          imageSrc="http://img.b2bpic.net/free-photo/young-handsome-man-choosing-cloth-shop_1303-19847.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/young-handsome-man-choosing-cloth-shop_1303-19847.jpg?_wi=7"
           imageAlt="Contact ZARBAFT ROYALE"
           mediaAnimation="slide-up"
           mediaPosition="right"

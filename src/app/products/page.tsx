@@ -46,31 +46,31 @@ export default function ShopPage() {
           background={{ variant: "plain" }}
           mediaItems={[
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/young-handsome-man-choosing-cloth-shop_1303-19847.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/young-handsome-man-choosing-cloth-shop_1303-19847.jpg?_wi=8",
               imageAlt: "Luxury collection item 1",
             },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/thimble-silk-high-angle_23-2148897940.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/thimble-silk-high-angle_23-2148897940.jpg?_wi=2",
               imageAlt: "Luxury collection item 2",
             },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/pretty-blonde-woman-with-wavy-hair-dressed-skirt-light-blouse-white-jacket-sits-chair_197531-33594.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/pretty-blonde-woman-with-wavy-hair-dressed-skirt-light-blouse-white-jacket-sits-chair_197531-33594.jpg?_wi=2",
               imageAlt: "Luxury collection item 3",
             },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/young-handsome-man-choosing-cloth-shop_1303-19847.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/young-handsome-man-choosing-cloth-shop_1303-19847.jpg?_wi=9",
               imageAlt: "Luxury collection item 4",
             },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/luxurious-dark-blue-silk-fabric-drapes-with-elegant-folds_84443-73639.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/luxurious-dark-blue-silk-fabric-drapes-with-elegant-folds_84443-73639.jpg?_wi=2",
               imageAlt: "Luxury collection item 5",
             },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/young-handsome-man-choosing-cloth-shop_1303-19847.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/young-handsome-man-choosing-cloth-shop_1303-19847.jpg?_wi=10",
               imageAlt: "Luxury collection item 6",
             },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/side-view-gorgeous-girl-lace-dress-bending-backward_7502-9033.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/side-view-gorgeous-girl-lace-dress-bending-backward_7502-9033.jpg?_wi=2",
               imageAlt: "Luxury collection item 7",
             },
           ]}
@@ -96,7 +96,7 @@ export default function ShopPage() {
               description:
                 "An exquisite handwoven silk ensemble featuring intricate patterns and luxurious draping. Perfect for special occasions and everyday elegance.",
               tags: ["Silk", "Handwoven", "Luxury"],
-              imageSrc: "http://img.b2bpic.net/free-photo/young-handsome-man-choosing-cloth-shop_1303-19847.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/young-handsome-man-choosing-cloth-shop_1303-19847.jpg?_wi=11",
               imageAlt: "Handwoven silk ensemble",
             },
             {
@@ -106,7 +106,7 @@ export default function ShopPage() {
               description:
                 "Crafted from pure cashmere sourced from the finest mills, this coat combines warmth with sophistication. A timeless investment piece.",
               tags: ["Cashmere", "Outerwear", "Investment"],
-              imageSrc: "http://img.b2bpic.net/free-photo/side-view-gorgeous-girl-lace-dress-bending-backward_7502-9033.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/side-view-gorgeous-girl-lace-dress-bending-backward_7502-9033.jpg?_wi=3",
               imageAlt: "Signature cashmere coat",
             },
             {
@@ -116,7 +116,7 @@ export default function ShopPage() {
               description:
                 "This heritage embroidered dress showcases traditional craftsmanship combined with contemporary design. A statement piece for the discerning eye.",
               tags: ["Embroidered", "Heritage", "Unique"],
-              imageSrc: "http://img.b2bpic.net/free-photo/young-handsome-man-choosing-cloth-shop_1303-19847.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/young-handsome-man-choosing-cloth-shop_1303-19847.jpg?_wi=12",
               imageAlt: "Heritage embroidered dress",
             },
           ]}

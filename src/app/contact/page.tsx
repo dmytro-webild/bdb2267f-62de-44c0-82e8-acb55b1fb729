@@ -52,7 +52,7 @@ export default function ContactPage() {
             rows: 5,
           }}
           useInvertedBackground={false}
-          imageSrc="http://img.b2bpic.net/free-photo/young-handsome-man-choosing-cloth-shop_1303-19847.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/young-handsome-man-choosing-cloth-shop_1303-19847.jpg?_wi=15"
           imageAlt="ZARBAFT ROYALE contact"
           mediaAnimation="slide-up"
           mediaPosition="right"
@@ -68,7 +68,7 @@ export default function ContactPage() {
           description="Customer Support Hours: Monday - Friday, 10am - 6pm"
           subdescription="Email: support@zarbaft-royale.com | Phone: +92-300-1234567"
           icon={MessageSquare}
-          imageSrc="http://img.b2bpic.net/free-photo/young-handsome-man-choosing-cloth-shop_1303-19847.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/young-handsome-man-choosing-cloth-shop_1303-19847.jpg?_wi=16"
           imageAlt="Contact ZARBAFT ROYALE"
           mediaAnimation="slide-up"
           useInvertedBackground={false}
