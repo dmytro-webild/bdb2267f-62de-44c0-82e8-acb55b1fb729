@@ -5,31 +5,18 @@ import { ServiceWrapper } from "@/components/ServiceWrapper";
 import Tag from "@/tag/Tag";
 
 const interTight = Inter_Tight({
-  variable: "--font-inter-tight",
-  subsets: ["latin"],
+  variable: "--font-inter-tight",  subsets: ["latin"],
   weight: ["100", "200", "300", "400", "500", "600", "700", "800", "900"],
 });
 
 export const metadata: Metadata = {
-  title: "ZARBAFT ROYALE - Premium Luxury Fashion",
-  description: "Discover timeless elegance with ZARBAFT ROYALE's curated collection of premium luxury apparel. Crafted with precision, designed for sophistication.",
-  keywords: "luxury fashion, premium apparel, designer clothing, high-end collection, elegant wear",
-  metadataBase: new URL("https://zarbaft-royale.com"),
+  title: "ZARBAFT ROYALE - Premium Luxury Fashion",  description: "Discover timeless elegance with ZARBAFT ROYALE's curated collection of premium luxury apparel. Crafted with precision, designed for sophistication.",  keywords: "luxury fashion, premium apparel, designer clothing, high-end collection, elegant wear",  metadataBase: new URL("https://zarbaft-royale.com"),
   alternates: {
-    canonical: "https://zarbaft-royale.com",
-  },
+    canonical: "https://zarbaft-royale.com"},
   openGraph: {
-    title: "ZARBAFT ROYALE - Premium Luxury Fashion",
-    description: "Experience unparalleled quality and exclusive designs from ZARBAFT ROYALE. Luxury fashion for the discerning few.",
-    url: "https://zarbaft-royale.com",
-    siteName: "ZARBAFT ROYALE",
-    type: "website",
-  },
+    title: "ZARBAFT ROYALE - Premium Luxury Fashion",    description: "Experience unparalleled quality and exclusive designs from ZARBAFT ROYALE. Luxury fashion for the discerning few.",    url: "https://zarbaft-royale.com",    siteName: "ZARBAFT ROYALE",    type: "website"},
   twitter: {
-    card: "summary_large_image",
-    title: "ZARBAFT ROYALE - Premium Luxury Fashion",
-    description: "Discover timeless elegance with ZARBAFT ROYALE's curated collection of premium luxury apparel.",
-  },
+    card: "summary_large_image",    title: "ZARBAFT ROYALE - Premium Luxury Fashion",    description: "Discover timeless elegance with ZARBAFT ROYALE's curated collection of premium luxury apparel."},
   robots: {
     index: true,
     follow: true,
